@@ -1,0 +1,11 @@
+{
+  "eslint.options": {
+    "overrideConfigFile": "apps/web/eslint.config.mjs"
+  },
+  "eslint.validate": ["javascript", "typescript", "javascriptreact", "typescriptreact"],
+  "eslint.run": "onType",
+  "eslint.alwaysShowStatus": true,
+  
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true
+}

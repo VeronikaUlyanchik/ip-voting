@@ -1,0 +1,44 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "db:generate": "dotenv -e .env prisma generate --schema=./prisma/schema.prisma .env",
+    "db:push": "dotenv -e .env prisma db push --schema=./prisma/schema.prisma",
+    "db:seed": "prisma db seed"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@koa/cors": "^5.0.0",
+    "@koa/router": "^14.0.0",
+    "@prisma/client": "^6.16.3",
+    "app-schemas": "*",
+    "dotenv": "^17.2.3",
+    "koa": "^3.0.1",
+    "koa-bodyparser": "^4.4.1",
+    "koa-helmet": "^8.0.1",
+    "koa-mount": "^4.2.0",
+    "koa-qs": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/koa": "^3.0.0",
+    "@types/koa__cors": "^5.0.0",
+    "@types/koa__router": "^12.0.4",
+    "@types/koa-bodyparser": "^4.3.12",
+    "@types/koa-helmet": "^6.0.8",
+    "@types/koa-mount": "^4.0.5",
+    "@types/koa-qs": "^2.0.3",
+    "dotenv-cli": "^10.0.0",
+    "eslint": "^8.57.1",
+    "eslint-config-custom": "*",
+    "prettier": "^3.6.2",
+    "prettier-config-custom": "*",
+    "prisma": "^6.16.3",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "5.6.3"
+  }
+}

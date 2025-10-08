@@ -1,0 +1,33 @@
+{
+  "name": "app-schemas",
+  "version": "0.0.0",
+  "main": "./src/index.ts",
+  "scripts": {
+    "tsc": "tsc --noEmit --watch",
+    "prettier": "prettier . --write --config .prettierrc.json",
+    "eslint": "eslint . --fix"
+  },
+  "dependencies": {
+    "zod": "*",
+    "dayjs": "*"
+  },
+  "devDependencies": {
+    "@types/node": "*",
+    "eslint": "*",
+    "lint-staged": "*",
+    "prettier": "*",
+    "tsconfig": "*",
+    "typescript": "*"
+  },
+  "lint-staged": {
+    "*.ts": [
+      "eslint --fix",
+      "bash -c 'tsc --noEmit'",
+      "prettier --write"
+    ],
+    "!*.ts": [
+      "prettier --write"
+    ]
+  }
+}
+
